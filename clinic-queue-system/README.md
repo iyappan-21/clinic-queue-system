@@ -228,3 +228,14 @@ The backend runs on **`http://localhost:8080`**.
    - On `/display`, open Browser DevTools → **Network** tab → inspect `GET /api/public/display` and the `/ws` WebSocket frames. Confirm only `doctorName`, `specialty`, `roomNumber`, `currentlyServing`, and `nextUp` token strings appear—never any patient name or mobile number.
 4. **Verify Doctor Authorization**:
    - Attempting to call `POST /api/doctor/queue/{entryId}/done` with Dr. Karthik's JWT for an entry assigned to Dr. Ananya returns `403 Forbidden`.
+
+
+## Live Application
+- **Live App:** https://clinic-queue-app-x8qx.onrender.com
+- **Public Waiting Room Screen (No Sign-In):** https://clinic-queue-app-x8qx.onrender.com/display
+
+## What Is Not Finished (Planned for Phase 2)
+- English/Tamil language toggle and Web Speech API voice announcements on `/display`.
+- QR-code patient self check-in page.
+- Patients-per-doctor-per-hour analytics chart.
+- Admin UI for adding extra staff accounts and a Skip/Re-queue option for absent patients.
